@@ -67,3 +67,14 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# macOS
+.DS_Store
+._*
+*.dSYM
+*.dSYM/
+.AppleDouble
+.LSOverride
+Icon
+.Spotlight-V100
+.Trashes
